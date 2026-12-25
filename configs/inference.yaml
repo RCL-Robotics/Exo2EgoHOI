@@ -1,0 +1,14 @@
+model_path: checkpoints/Wan2.1-I2V-14B-480P-Diffusers
+checkpoint_dir: checkpoints/Exo2EgoHOI
+meta_data_file: examples/manifest.json
+out: outputs/inference
+hoi_prior_channels: 8
+hand_prior_encode_mode: prior_adapter
+hand_prior_scale: 1.0
+latent_layout: exo_ego
+exo_ca_mode: dual_gate
+exo_ca_full_token_mode: global_mask_reordered
+exo_ca_include_ego_tokens: true
+rope_ego_x_offset: 128
+seed: 42
+skip_existing: true
