@@ -36,13 +36,22 @@ a { color: var(--link); }
   text-align: center;
 }
 .paper-header h1 {
-  margin: 0 auto 20px;
+  margin: 0 auto 10px;
   font-size: clamp(27px, 3vw, 38px);
   font-weight: 500;
   line-height: 1.28;
   letter-spacing: -.025em;
 }
 .paper-header h1 strong { font-weight: 750; }
+.title-exo { color: #215e91; }
+.title-ego { color: #13766d; }
+.title-hoi { color: #a24b1c; }
+.paper-venue {
+  margin: 0 0 16px;
+  color: #245d8a;
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.35;
+}
 .paper-authors {
   max-width: 1020px;
   margin: 0 auto 10px;
@@ -86,7 +95,6 @@ a { color: var(--link); }
   text-decoration: none;
 }
 a.paper-link:hover { background: #17496f; border-color: #17496f; }
-.paper-link-pending { border-color: #cbd2d9; background: #f4f6f8; color: #59636d; cursor: default; }
 .paper-tldr {
   display: flex;
   flex-direction: column;
@@ -161,7 +169,17 @@ h3 { line-height: 1.3; }
 }
 .method-section-heading { margin-top: 56px; }
 
-.gallery-section, .metrics-section { border-top: 1px solid #e5e5e5; }
+.gallery-section, .metrics-section, .citation-section { border-top: 1px solid #e5e5e5; }
+.citation-section pre {
+  margin: 0;
+  padding: 16px 20px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #f4f8fc;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.citation-section code { font: 14px/1.6 ui-monospace, Menlo, Consolas, monospace; }
 .section-heading { margin: 0 0 26px; }
 .section-heading h2 { margin-bottom: 10px; }
 .heading-note {
